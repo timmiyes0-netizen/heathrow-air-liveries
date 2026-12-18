@@ -1,0 +1,21 @@
+
+{
+  "name": "HEATHROW AIR",
+  "color": "#D8B4FF",
+  "bgcolor": "#3B075C",
+  "aircrafts": {
+    "24": {
+      "name": "Airbus a350-900",
+      "liveries": [
+        {
+          "name": "Christmas Edition",
+          "texture": [
+            "YOUR_PUBLIC_PNG_URL"
+          ],
+          "credits": "PRAYAGPLAYZ"
+        }
+      ],
+      "labels": ["Texture"]
+    }
+  }
+}
