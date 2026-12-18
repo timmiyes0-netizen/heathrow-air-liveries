@@ -10,7 +10,7 @@
         {
           "name": "Christmas Edition",
           "texture": [
-            "YOUR_PUBLIC_PNG_URL"
+            "https://raw.githubusercontent.com/timmiyes0-netizen/heathrow-air-liveries/refs/heads/main/heathrow_air_A350_christmas_texture_draft%20(1).png"
           ],
           "credits": "PRAYAGPLAYZ"
         }
